@@ -1,0 +1,5 @@
+# Credenciais e dados de clientes nunca vão para o Git
+.env
+dados/
+__pycache__/
+*.pyc
